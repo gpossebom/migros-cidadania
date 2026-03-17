@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">migros-cidadania</string>
+    <string name="title_activity_main">migros-cidadania</string>
+    <string name="package_name">com.migros.cidadania</string>
+    <string name="custom_url_scheme">com.migros.cidadania</string>
+</resources>
